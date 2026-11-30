@@ -10,6 +10,6 @@ SQL/Python analyses that turn data into decisions.
 - [Flask Sales Dashboard](https://github.com/Anant9717/flask-sales-dashboard): Flask + MySQL app with Power BI reporting
 - [SQL Practice](https://github.com/Anant9717/sql-practice): business queries on Superstore
 
-📫 [LinkedIn](your-link) · anant.jaiswal1@gmail.com
+📫 [LinkedIn](www.linkedin.com/in/anant-jaiswal-4b57621b5) · anant.jaiswal1@gmail.com
 
-www.linkedin.com/in/anant-jaiswal-4b57621b5
+
